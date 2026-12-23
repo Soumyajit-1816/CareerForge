@@ -2,8 +2,6 @@
 
 ## 📌 Introduction
 
-## 📌 Introduction
-
 CareerForge is an AI-powered career development platform designed to help students and job seekers with resume building, resume analysis, interview preparation, cover letter generation, and job discovery.
 
 The platform brings multiple career-related tools together into one application, helping users streamline their job preparation process.
@@ -28,7 +26,7 @@ Follow these steps to clone the repository, install dependencies and run the bac
 
 ```powershell
 git clone https://github.com/Soumyajit-1816/CareerForge.git
-cd CareerForge
+cd CareerForge "CareerForge/carrier platform"
 ```
 
 2. Backend (API + payments)
