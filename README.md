@@ -2,8 +2,6 @@
 
 ## 📌 Introduction
 
-## 📌 Introduction
-
 CareerForge is an AI-powered career development platform designed to help students and job seekers with resume building, resume analysis, interview preparation, cover letter generation, and job discovery.
 
 The platform brings multiple career-related tools together into one application, helping users streamline their job preparation process.
@@ -529,8 +527,6 @@ Features include:
 * Plan Upgrades
 * Real Transaction Support
 * SaaS Billing Infrastructure
-
-Although currently operating in test mode for demonstration purposes, the system is fully functional and capable of processing actual payments.
 
 The Razorpay integration is currently configured in test mode for demonstration and testing purposes. Live payment processing requires production credentials and configuration.
 
