@@ -26,7 +26,7 @@ Follow these steps to clone the repository, install dependencies and run the bac
 
 ```powershell
 git clone https://github.com/Soumyajit-1816/CareerForge.git
-cd CareerForge
+cd "CareerForge/carrier platform"
 ```
 
 2. Backend (API + payments)
